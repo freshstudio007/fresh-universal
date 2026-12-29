@@ -1,4 +1,4 @@
-const CACHE="fresh-universal-v2635-clean-pages-1";
+const CACHE="fresh-universal-v2636-search-close-1";
 const ASSETS=["./", "index.html", "manifest.json", "icons/icon.svg", "app-0.b64','app-1.b64','app-2.b64','app-3.b64", "fresh-hub-catalog.json"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil((async()=>{
