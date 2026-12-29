@@ -1,0 +1,577 @@
+{
+ "generated": "2026-12-22",
+ "translations": {
+  "kjv": {
+   "title": "King James Version (KJV), 1769 standardized text",
+   "license": "Public domain in most of the world; UK printing/import under Crown letters patent",
+   "source": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
+   "source_sha256": "78f16ccdd16a03866285e103a0bb147480efaab6466d345e6de26a6cf0486d92",
+   "totals": {
+    "books": 66,
+    "chapters": 1189,
+    "verses": 31102,
+    "words": 789642
+   },
+   "book_names": {
+    "GEN": "Genesis",
+    "EXO": "Exodus",
+    "LEV": "Leviticus",
+    "NUM": "Numbers",
+    "DEU": "Deuteronomy",
+    "JOS": "Joshua",
+    "JDG": "Judges",
+    "RUT": "Ruth",
+    "1SA": "1 Samuel",
+    "2SA": "2 Samuel",
+    "1KI": "1 Kings",
+    "2KI": "2 Kings",
+    "1CH": "1 Chronicles",
+    "2CH": "2 Chronicles",
+    "EZR": "Ezra",
+    "NEH": "Nehemiah",
+    "EST": "Esther",
+    "JOB": "Job",
+    "PSA": "Psalms",
+    "PRO": "Proverbs",
+    "ECC": "Ecclesiastes",
+    "SNG": "Song of Solomon",
+    "ISA": "Isaiah",
+    "JER": "Jeremiah",
+    "LAM": "Lamentations",
+    "EZK": "Ezekiel",
+    "DAN": "Daniel",
+    "HOS": "Hosea",
+    "JOL": "Joel",
+    "AMO": "Amos",
+    "OBA": "Obadiah",
+    "JON": "Jonah",
+    "MIC": "Micah",
+    "NAM": "Nahum",
+    "HAB": "Habakkuk",
+    "ZEP": "Zephaniah",
+    "HAG": "Haggai",
+    "ZEC": "Zechariah",
+    "MAL": "Malachi",
+    "MAT": "Matthew",
+    "MRK": "Mark",
+    "LUK": "Luke",
+    "JHN": "John",
+    "ACT": "Acts",
+    "ROM": "Romans",
+    "1CO": "1 Corinthians",
+    "2CO": "2 Corinthians",
+    "GAL": "Galatians",
+    "EPH": "Ephesians",
+    "PHP": "Philippians",
+    "COL": "Colossians",
+    "1TH": "1 Thessalonians",
+    "2TH": "2 Thessalonians",
+    "1TI": "1 Timothy",
+    "2TI": "2 Timothy",
+    "TIT": "Titus",
+    "PHM": "Philemon",
+    "HEB": "Hebrews",
+    "JAS": "James",
+    "1PE": "1 Peter",
+    "2PE": "2 Peter",
+    "1JN": "1 John",
+    "2JN": "2 John",
+    "3JN": "3 John",
+    "JUD": "Jude",
+    "REV": "Revelation"
+   }
+  },
+  "web": {
+   "title": "World English Bible (WEB), modern easy English",
+   "license": "Public domain",
+   "source": "https://ebible.org/Scriptures/engwebp_usfm.zip",
+   "source_sha256": "806602a6d4946fadfe2977e29a2c39d1e89dedfbdd259a61c99cfe245540da45",
+   "totals": {
+    "books": 66,
+    "chapters": 1189,
+    "verses": 31098,
+    "words": 755330
+   },
+   "book_names": {
+    "GEN": "Genesis",
+    "EXO": "Exodus",
+    "LEV": "Leviticus",
+    "NUM": "Numbers",
+    "DEU": "Deuteronomy",
+    "JOS": "Joshua",
+    "JDG": "Judges",
+    "RUT": "Ruth",
+    "1SA": "1 Samuel",
+    "2SA": "2 Samuel",
+    "1KI": "1 Kings",
+    "2KI": "2 Kings",
+    "1CH": "1 Chronicles",
+    "2CH": "2 Chronicles",
+    "EZR": "Ezra",
+    "NEH": "Nehemiah",
+    "EST": "Esther",
+    "JOB": "Job",
+    "PSA": "Psalms",
+    "PRO": "Proverbs",
+    "ECC": "Ecclesiastes",
+    "SNG": "Song of Solomon",
+    "ISA": "Isaiah",
+    "JER": "Jeremiah",
+    "LAM": "Lamentations",
+    "EZK": "Ezekiel",
+    "DAN": "Daniel",
+    "HOS": "Hosea",
+    "JOL": "Joel",
+    "AMO": "Amos",
+    "OBA": "Obadiah",
+    "JON": "Jonah",
+    "MIC": "Micah",
+    "NAM": "Nahum",
+    "HAB": "Habakkuk",
+    "ZEP": "Zephaniah",
+    "HAG": "Haggai",
+    "ZEC": "Zechariah",
+    "MAL": "Malachi",
+    "MAT": "Matthew",
+    "MRK": "Mark",
+    "LUK": "Luke",
+    "JHN": "John",
+    "ACT": "Acts",
+    "ROM": "Romans",
+    "1CO": "1 Corinthians",
+    "2CO": "2 Corinthians",
+    "GAL": "Galatians",
+    "EPH": "Ephesians",
+    "PHP": "Philippians",
+    "COL": "Colossians",
+    "1TH": "1 Thessalonians",
+    "2TH": "2 Thessalonians",
+    "1TI": "1 Timothy",
+    "2TI": "2 Timothy",
+    "TIT": "Titus",
+    "PHM": "Philemon",
+    "HEB": "Hebrews",
+    "JAS": "James",
+    "1PE": "1 Peter",
+    "2PE": "2 Peter",
+    "1JN": "1 John",
+    "2JN": "2 John",
+    "3JN": "3 John",
+    "JUD": "Jude",
+    "REV": "Revelation"
+   }
+  },
+  "yor": {
+   "title": "Biblica Open Yoruba Contemporary Bible 2017 (OYCB)",
+   "license": "CC BY-SA 4.0, Copyright (c) 2009, 2017 Biblica, Inc.",
+   "source": "https://ebible.org/Scriptures/yor_usfm.zip",
+   "source_sha256": "9812a7c25d3f5af20d80e621f725c5bf0dc8c89b7a4d2617f7f5169291ab481a",
+   "totals": {
+    "books": 66,
+    "chapters": 1189,
+    "verses": 31087,
+    "words": 897335
+   },
+   "book_names": {
+    "GEN": "Gẹnẹsisi",
+    "EXO": "Eksodu",
+    "LEV": "Lefitiku",
+    "NUM": "Numeri",
+    "DEU": "Deuteronomi",
+    "JOS": "Joṣua",
+    "JDG": "Onidajọ",
+    "RUT": "Rutu",
+    "1SA": "1 Samuẹli",
+    "2SA": "2 Samuẹli",
+    "1KI": "1 Ọba",
+    "2KI": "2 Ọba",
+    "1CH": "1 Kronika",
+    "2CH": "2 Kronika",
+    "EZR": "Esra",
+    "NEH": "Nehemiah",
+    "EST": "Esteri",
+    "JOB": "Jobu",
+    "PSA": "Saamu",
+    "PRO": "Òwe",
+    "ECC": "Oniwaasu",
+    "SNG": "Orin Solomoni",
+    "ISA": "Isaiah",
+    "JER": "Jeremiah",
+    "LAM": "Ẹkún Jeremiah",
+    "EZK": "Esekiẹli",
+    "DAN": "Daniẹli",
+    "HOS": "Hosea",
+    "JOL": "Joẹli",
+    "AMO": "Amosi",
+    "OBA": "Obadiah",
+    "JON": "Jona",
+    "MIC": "Mika",
+    "NAM": "Nahumu",
+    "HAB": "Habakuku",
+    "ZEP": "Sefaniah",
+    "HAG": "Hagai",
+    "ZEC": "Sekariah",
+    "MAL": "Malaki",
+    "MAT": "Matiu",
+    "MRK": "Marku",
+    "LUK": "Luku",
+    "JHN": "Johanu",
+    "ROM": "Romu",
+    "1CO": "1 Kọrinti",
+    "2CO": "2 Kọrinti",
+    "GAL": "Galatia",
+    "EPH": "Efesu",
+    "PHP": "Filipi",
+    "COL": "Kolose",
+    "1TH": "1 Tẹsalonika",
+    "2TH": "2 Tẹsalonika",
+    "1TI": "1 Timotiu",
+    "2TI": "2 Timotiu",
+    "TIT": "Titu",
+    "PHM": "Filemoni",
+    "HEB": "Heberu",
+    "JAS": "Jakọbu",
+    "2PE": "2 Peteru",
+    "1JN": "1 Johanu",
+    "2JN": "2 Johanu",
+    "JUD": "Juda",
+    "REV": "Ìfihàn",
+    "ACT": "Ìṣe àwọn Aposteli",
+    "1PE": "1 Peteru",
+    "3JN": "3 Johanu"
+   }
+  }
+ },
+ "books": [
+  {
+   "code": "GEN",
+   "en": "Genesis",
+   "testament": "OT"
+  },
+  {
+   "code": "EXO",
+   "en": "Exodus",
+   "testament": "OT"
+  },
+  {
+   "code": "LEV",
+   "en": "Leviticus",
+   "testament": "OT"
+  },
+  {
+   "code": "NUM",
+   "en": "Numbers",
+   "testament": "OT"
+  },
+  {
+   "code": "DEU",
+   "en": "Deuteronomy",
+   "testament": "OT"
+  },
+  {
+   "code": "JOS",
+   "en": "Joshua",
+   "testament": "OT"
+  },
+  {
+   "code": "JDG",
+   "en": "Judges",
+   "testament": "OT"
+  },
+  {
+   "code": "RUT",
+   "en": "Ruth",
+   "testament": "OT"
+  },
+  {
+   "code": "1SA",
+   "en": "1 Samuel",
+   "testament": "OT"
+  },
+  {
+   "code": "2SA",
+   "en": "2 Samuel",
+   "testament": "OT"
+  },
+  {
+   "code": "1KI",
+   "en": "1 Kings",
+   "testament": "OT"
+  },
+  {
+   "code": "2KI",
+   "en": "2 Kings",
+   "testament": "OT"
+  },
+  {
+   "code": "1CH",
+   "en": "1 Chronicles",
+   "testament": "OT"
+  },
+  {
+   "code": "2CH",
+   "en": "2 Chronicles",
+   "testament": "OT"
+  },
+  {
+   "code": "EZR",
+   "en": "Ezra",
+   "testament": "OT"
+  },
+  {
+   "code": "NEH",
+   "en": "Nehemiah",
+   "testament": "OT"
+  },
+  {
+   "code": "EST",
+   "en": "Esther",
+   "testament": "OT"
+  },
+  {
+   "code": "JOB",
+   "en": "Job",
+   "testament": "OT"
+  },
+  {
+   "code": "PSA",
+   "en": "Psalms",
+   "testament": "OT"
+  },
+  {
+   "code": "PRO",
+   "en": "Proverbs",
+   "testament": "OT"
+  },
+  {
+   "code": "ECC",
+   "en": "Ecclesiastes",
+   "testament": "OT"
+  },
+  {
+   "code": "SNG",
+   "en": "Song of Solomon",
+   "testament": "OT"
+  },
+  {
+   "code": "ISA",
+   "en": "Isaiah",
+   "testament": "OT"
+  },
+  {
+   "code": "JER",
+   "en": "Jeremiah",
+   "testament": "OT"
+  },
+  {
+   "code": "LAM",
+   "en": "Lamentations",
+   "testament": "OT"
+  },
+  {
+   "code": "EZK",
+   "en": "Ezekiel",
+   "testament": "OT"
+  },
+  {
+   "code": "DAN",
+   "en": "Daniel",
+   "testament": "OT"
+  },
+  {
+   "code": "HOS",
+   "en": "Hosea",
+   "testament": "OT"
+  },
+  {
+   "code": "JOL",
+   "en": "Joel",
+   "testament": "OT"
+  },
+  {
+   "code": "AMO",
+   "en": "Amos",
+   "testament": "OT"
+  },
+  {
+   "code": "OBA",
+   "en": "Obadiah",
+   "testament": "OT"
+  },
+  {
+   "code": "JON",
+   "en": "Jonah",
+   "testament": "OT"
+  },
+  {
+   "code": "MIC",
+   "en": "Micah",
+   "testament": "OT"
+  },
+  {
+   "code": "NAM",
+   "en": "Nahum",
+   "testament": "OT"
+  },
+  {
+   "code": "HAB",
+   "en": "Habakkuk",
+   "testament": "OT"
+  },
+  {
+   "code": "ZEP",
+   "en": "Zephaniah",
+   "testament": "OT"
+  },
+  {
+   "code": "HAG",
+   "en": "Haggai",
+   "testament": "OT"
+  },
+  {
+   "code": "ZEC",
+   "en": "Zechariah",
+   "testament": "OT"
+  },
+  {
+   "code": "MAL",
+   "en": "Malachi",
+   "testament": "OT"
+  },
+  {
+   "code": "MAT",
+   "en": "Matthew",
+   "testament": "NT"
+  },
+  {
+   "code": "MRK",
+   "en": "Mark",
+   "testament": "NT"
+  },
+  {
+   "code": "LUK",
+   "en": "Luke",
+   "testament": "NT"
+  },
+  {
+   "code": "JHN",
+   "en": "John",
+   "testament": "NT"
+  },
+  {
+   "code": "ACT",
+   "en": "Acts",
+   "testament": "NT"
+  },
+  {
+   "code": "ROM",
+   "en": "Romans",
+   "testament": "NT"
+  },
+  {
+   "code": "1CO",
+   "en": "1 Corinthians",
+   "testament": "NT"
+  },
+  {
+   "code": "2CO",
+   "en": "2 Corinthians",
+   "testament": "NT"
+  },
+  {
+   "code": "GAL",
+   "en": "Galatians",
+   "testament": "NT"
+  },
+  {
+   "code": "EPH",
+   "en": "Ephesians",
+   "testament": "NT"
+  },
+  {
+   "code": "PHP",
+   "en": "Philippians",
+   "testament": "NT"
+  },
+  {
+   "code": "COL",
+   "en": "Colossians",
+   "testament": "NT"
+  },
+  {
+   "code": "1TH",
+   "en": "1 Thessalonians",
+   "testament": "NT"
+  },
+  {
+   "code": "2TH",
+   "en": "2 Thessalonians",
+   "testament": "NT"
+  },
+  {
+   "code": "1TI",
+   "en": "1 Timothy",
+   "testament": "NT"
+  },
+  {
+   "code": "2TI",
+   "en": "2 Timothy",
+   "testament": "NT"
+  },
+  {
+   "code": "TIT",
+   "en": "Titus",
+   "testament": "NT"
+  },
+  {
+   "code": "PHM",
+   "en": "Philemon",
+   "testament": "NT"
+  },
+  {
+   "code": "HEB",
+   "en": "Hebrews",
+   "testament": "NT"
+  },
+  {
+   "code": "JAS",
+   "en": "James",
+   "testament": "NT"
+  },
+  {
+   "code": "1PE",
+   "en": "1 Peter",
+   "testament": "NT"
+  },
+  {
+   "code": "2PE",
+   "en": "2 Peter",
+   "testament": "NT"
+  },
+  {
+   "code": "1JN",
+   "en": "1 John",
+   "testament": "NT"
+  },
+  {
+   "code": "2JN",
+   "en": "2 John",
+   "testament": "NT"
+  },
+  {
+   "code": "3JN",
+   "en": "3 John",
+   "testament": "NT"
+  },
+  {
+   "code": "JUD",
+   "en": "Jude",
+   "testament": "NT"
+  },
+  {
+   "code": "REV",
+   "en": "Revelation",
+   "testament": "NT"
+  }
+ ]
+}
