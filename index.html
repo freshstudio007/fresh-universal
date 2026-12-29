@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fresh Universal AI Intelligence Tools</title>
+<meta name="description" content="26,897 offline tools, Version 26.4 Samples Alive, dictionary 904,945 words, Bible, novels, children, games, photography, business, Nigeria life.">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0b14">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Fresh Universal">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<style>body{margin:0;font-family:system-ui,Arial,sans-serif;background:#0b0b14;color:#fff;display:grid;place-items:center;min-height:100vh;text-align:center;padding:24px}button{border:0;border-radius:999px;padding:14px 22px;font-weight:900;font-size:16px;color:#fff;background:linear-gradient(90deg,#ff004c,#ff8a00);cursor:pointer;display:none;margin-top:16px}</style>
+</head><body><div><img src="icons/icon.svg" alt="Fresh Universal" width="96" height="96" style="border-radius:22px"><h1>Fresh Universal AI Intelligence Tools</h1><p id="s">Loading 26,897 tools, Version 26.4 Samples Alive...</p><button id="installBtn">⬇ Install Fresh Universal</button></div>
+<script>
+window.__deferredInstall=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.__deferredInstall=e;var b=document.getElementById('installBtn');if(b)b.style.display='inline-block';});
+document.getElementById('installBtn').onclick=async function(){var d=window.__deferredInstall;if(d){d.prompt();try{await d.userChoice}catch(e){}window.__deferredInstall=null;this.style.display='none';}};
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+(async()=>{try{
+ const parts=await Promise.all(['app-0.b64','app-1.b64','app-2.b64','app-3.b64'].map(async u=>{const r=await fetch(u);if(!r.ok)throw new Error('app '+r.status);return (await r.text()).trim();}));
+ const bin=atob(parts.join(''));const bytes=new Uint8Array(bin.length);
+ for(let k=0;k<bin.length;k++)bytes[k]=bin.charCodeAt(k);
+ const txt=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+ document.open();document.write(txt);document.close();
+}catch(e){document.getElementById('s').textContent='Loading failed. Please refresh. '+e.message;}})();
+</script></body></html>
